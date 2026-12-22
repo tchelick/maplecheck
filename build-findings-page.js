@@ -56,18 +56,13 @@ function esc(s) {
 // being Japanese-owned is.
 const SECTIONS = [
   {
-    id: "pending",
-    title: "Sold — but the deal hasn't closed yet",
-    blurb:
-      "These are still Canadian-owned today, in law. Each has agreed to be bought by a foreign company, and none of those deals has completed. We do not move the label until a sale legally closes, because deals do fall through — but you should know it is coming.",
-    domains: ["roots.com", "jamiesonvitamins.com"],
-  },
-  {
     id: "founded-here",
     title: "Founded in Canada. Not Canadian-owned any more.",
     blurb:
       "Every one of these began here, and most still employ Canadians, design here, or brew and sew here. What changed is who receives the profit.",
     domains: [
+      "roots.com",
+      "jamiesonvitamins.com",
       "arcteryx.com",
       "skipthedishes.com",
       "sleeman.ca",
