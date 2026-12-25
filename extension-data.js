@@ -1086,6 +1086,9 @@ const OWNERSHIP_DATA = {
   "olddutchfoods.ca": { brand: "Old Dutch", ownership: "verify", category: "Food & Drink", tags: ["chips", "potato chips", "snacks"], hq: "Winnipeg, Manitoba (Canadian head office)", note: "Old Dutch Foods began in Minnesota, where the privately held US parent, Old Dutch Foods Inc., is based in Roseville. Its Canadian arm, Old Dutch Foods Ltd., has had its head office and a chip plant in Winnipeg since 1954 and runs several Canadian plants. The Canadian company is a separate legal entity, but no public source found says who owns it: the US parent, the same family, or someone else. No ownership flag is assigned until that is confirmed through a registry or the company's own statement.", confidence: "verify",
     alternatives: [] },
 
+  "capablegroupinc.ca": { brand: "Capable Group", ownership: "Canada", category: "Home & Furniture", tags: ["home renovation", "basement renovation", "kitchen renovation", "custom cabinets"], hq: "Woodbridge (Vaughan), Ontario", note: "Design-build renovation company serving Toronto and the GTA, with a showroom in Woodbridge. Its legal entity is Cap-able Group Consulting Inc., incorporated federally in 2017 (Corporations Canada #1017846-2, active). The registry's beneficial-ownership filing, last confirmed in June 2026, lists Yan Margulis as directly holding more than 75% of the shares, and the company's own site names Margulis as founder and owner. Ownership only: where its cabinets and materials are made has not been checked, so made-in is left unset.", confidence: "high",
+    alternatives: [] },
+
 };
 
 // Alternate domains for the same company. Chains routinely run a .com and a
